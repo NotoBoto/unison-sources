@@ -43,6 +43,7 @@ export interface ChapterStub {
   id: string; title: string; url: string; volume?: string;
   date?: string;                   // ISO 8601, UTC, with Z
   locked?: boolean;
+  duration?: number;               // seconds; audio chapters (LibriVox sections), so the list shows lengths before chapter()
 }
 
 export interface Image { after: number; src: string; w?: number; h?: number }   // after: paragraph index, -1 = before the first
@@ -84,5 +85,8 @@ export interface FetchInit {
   /** Response headers the plugin needs besides content-type and retry-after (lower case), e.g. ["reader-secret"].
    *  Hosts may return more; golden fixtures keep exactly these. Cookies are never returned. */
   responseHeaders?: string[];
+  /** The host may answer from a copy it kept, revalidated with ETag / Last-Modified (Gutenberg: every chapter is cut
+   *  from the same 1–4 MB book file). Hosts that ignore it simply download again — same result, only slower. */
+  cacheable?: boolean;
 }
 export interface FetchResponse { status: number; headers: Record<string, string>; text: string; url: string }
