@@ -1,0 +1,17 @@
+{
+  "id": "gutenberg",
+  "name": "Project Gutenberg",
+  "version": "1.0.0",
+  "api": 1,
+  "lang": "en",
+  "site": "https://www.gutenberg.org",
+  "domains": ["notoboto.github.io", "mirror.csclub.uwaterloo.ca", "mirrors.xmission.com", "gutenberg.pglaf.org", "aleph.pglaf.org"],
+  "icon": "icons/gutenberg.png",
+  "content": ["text"],
+  "features": ["popular", "search", "filters", "byUrl"],
+  "nsfw": false,
+  "studio": "none",
+  "browser": "never",
+  "rateLimit": { "rps": 1, "burst": 2 },
+  "login": null
+}

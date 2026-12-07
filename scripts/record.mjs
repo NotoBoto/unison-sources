@@ -1,7 +1,9 @@
 // Records a golden test case from the live site.
 // Runs the built plugin in Node (V8) with real HTTP, honest User-Agent and the plugin's rateLimit,
 // and saves every response it used as a fixture: tests/cases/<plugin>/<name>.json
-// Usage: node scripts/record.mjs <plugin> <name> '<calls JSON>'
+// Usage: node scripts/record.mjs <plugin> <name> '<calls JSON>' [--local <url prefix>=<folder>]
+//   --local answers URLs under the prefix from a local folder: data this repository publishes itself (the Gutenberg
+//   catalog) can be recorded before it is on Pages, e.g. --local https://notoboto.github.io/unison-sources/=site/
 //   e.g. node scripts/record.mjs wikisource-ru hero '[{"fn":"details","args":["Герой нашего времени (Лермонтов)"]}]'
 import fs from "node:fs";
 import path from "node:path";
@@ -13,7 +15,7 @@ const PROJECT = process.env.UNISON_PROJECT ? path.resolve(process.env.UNISON_PRO
 export const USER_AGENT = "UnisonSources/0.1 (https://github.com/NotoBoto/unison)";
 
 /** Runs calls against the live site; returns {results, fixtures}. */
-export async function runLive(pluginId, calls, { log = console.log } = {}) {
+export async function runLive(pluginId, calls, { log = console.log, local = null } = {}) {
   const bundle = fs.readFileSync(path.join(PROJECT, "site/dist", pluginId + ".js"), "utf8");
   const fixtures = {};
   const store = {};
@@ -33,6 +35,14 @@ export async function runLive(pluginId, calls, { log = console.log } = {}) {
       const [url, init] = req.args;
       const host = new URL(url).hostname;
       if (!m.domains.some((d) => host === d || host.endsWith("." + d))) return [false, { code: "ENGINE", message: "domain not allowed: " + host }];
+      if (local && url.startsWith(local.prefix)) {
+        const f = path.join(local.dir, decodeURIComponent(url.slice(local.prefix.length).split("?")[0]));
+        const ok = fs.existsSync(f);
+        const r = { status: ok ? 200 : 404, headers: { "content-type": f.endsWith(".json") ? "application/json" : "text/plain" }, text: ok ? fs.readFileSync(f, "utf8") : "Not Found" };
+        log(`  LOCAL ${url.slice(0, 140)} → ${r.status}`);
+        fixtures[url] = r;
+        return [true, { ...r, url }];
+      }
       const wait = last + gap - Date.now();
       if (wait > 0) await new Promise((r) => setTimeout(r, wait));
       last = Date.now();
@@ -70,10 +80,13 @@ export async function runLive(pluginId, calls, { log = console.log } = {}) {
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
-  const [pluginId, name, callsJson] = process.argv.slice(2);
+  const argv = process.argv.slice(2);
+  const li = argv.indexOf("--local");
+  const local = li >= 0 ? (([prefix, dir]) => ({ prefix, dir: path.resolve(dir) }))(argv.splice(li, 2)[1].split(/=(.*)/s)) : null;
+  const [pluginId, name, callsJson] = argv;
   if (!pluginId || !name || !callsJson) { console.error("usage: record.mjs <plugin> <name> '<calls JSON>'"); process.exit(2); }
   const calls = JSON.parse(callsJson);
-  const { results, fixtures } = await runLive(pluginId, calls);
+  const { results, fixtures } = await runLive(pluginId, calls, { local });
   for (const r of results) if (r.result.err) console.warn(`! ${r.fn}: ${JSON.stringify(r.result.err)}`);
   const dir = path.join(PROJECT, "tests/cases", pluginId);
   fs.mkdirSync(dir, { recursive: true });

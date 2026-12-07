@@ -1,0 +1,141 @@
+{
+ "manifest": {
+  "id": "gutenberg",
+  "name": "Project Gutenberg",
+  "version": "1.0.0",
+  "api": 1,
+  "lang": "en",
+  "site": "https://www.gutenberg.org",
+  "domains": [
+   "notoboto.github.io",
+   "mirror.csclub.uwaterloo.ca",
+   "mirrors.xmission.com",
+   "gutenberg.pglaf.org",
+   "aleph.pglaf.org"
+  ],
+  "icon": "icons/gutenberg.png",
+  "content": [
+   "text"
+  ],
+  "features": [
+   "popular",
+   "search",
+   "filters",
+   "byUrl"
+  ],
+  "nsfw": false,
+  "studio": "none",
+  "browser": "never",
+  "rateLimit": {
+   "rps": 1,
+   "burst": 2
+  },
+  "login": null
+ },
+ "core": {
+  "version": "1.1.0"
+ },
+ "results": [
+  {
+   "fn": "search",
+   "args": [
+    "красавице",
+    1,
+    {
+     "lang": "ru"
+    }
+   ],
+   "result": {
+    "ok": {
+     "items": [
+      {
+       "id": "5316",
+       "title": "Красавице, которая нюхала табак",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/5316/pg5316.cover.small.jpg",
+       "author": "Aleksandr Sergeevich Pushkin"
+      }
+     ],
+     "hasNext": false
+    }
+   }
+  },
+  {
+   "fn": "search",
+   "args": [
+    "pushkin",
+    1,
+    {
+     "lang": "ru"
+    }
+   ],
+   "result": {
+    "ok": {
+     "items": [
+      {
+       "id": "5316",
+       "title": "Красавице, которая нюхала табак",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/5316/pg5316.cover.small.jpg",
+       "author": "Aleksandr Sergeevich Pushkin"
+      }
+     ],
+     "hasNext": false
+    }
+   }
+  },
+  {
+   "fn": "details",
+   "args": [
+    "5316"
+   ],
+   "result": {
+    "ok": {
+     "id": "5316",
+     "title": "Красавице, которая нюхала табак",
+     "tags": [
+      "Poetry"
+     ],
+     "status": "completed",
+     "url": "https://www.gutenberg.org/ebooks/5316",
+     "license": "public-domain",
+     "cover": "https://gutenberg.pglaf.org/cache/epub/5316/pg5316.cover.medium.jpg",
+     "author": "Aleksandr Sergeevich Pushkin",
+     "description": "\"Красавице, которая нюхала табак\" by Aleksandr Sergeevich Pushkin is a poetic work crafted during the early 19th century, which aligns with the Romantic era of literature. This poem delves into themes of beauty, desire, and the peculiar charm associated with tobacco use, exploring the contrasts between nature's allure and human cravings. The poem presents a speaker who is captivated by a beautiful woman named Климена, lamenting her unusual preference for inhaling tobacco instead of traditional flowers she once favored. The speaker meanders through a series of whimsical images, contrasting the beloved's choice with various characters, from an elderly professor to a young dragoon, each absorbed in their own tobacco rituals. Throughout, the speaker expresses a longing for transformation, fantasizing about being the tobacco that the woman cherishes so dearly, illustrating a blend of desire and melancholy. Ultimately, it captures the essence of unattainable love, revealing both admiration and a sense of resignation towards the bittersweet nature of longing.",
+     "lang": "ru"
+    }
+   }
+  },
+  {
+   "fn": "chapters",
+   "args": [
+    "5316"
+   ],
+   "result": {
+    "ok": [
+     {
+      "id": "all",
+      "title": "Красавице, которая нюхала",
+      "url": "https://www.gutenberg.org/ebooks/5316"
+     }
+    ]
+   }
+  },
+  {
+   "fn": "chapter",
+   "args": [
+    "5316",
+    "all"
+   ],
+   "result": {
+    "ok": {
+     "kind": "text",
+     "title": "Красавице, которая нюхала",
+     "paras": [
+      "табак Возможно ль? вместо роз, Амуром насажденных, Тюльпанов, гордо наклоненных, Душистых ландышей, ясминов и лилей, Которых ты всегда любила И прежде всякий день носила На мраморной груди твоей-- Возможно ль, милая Климена? Какая странная во вкусе перемена! . . Ты любишь обонять не утренний цветок, А вредную траву зелену, Искусством превращену В пушистый порошок! Пускай уже седой профессор Геттингена, На старой кафедре согнувшися дугой, Вперив в латинщину глубокий разум свой, Раскашлявшись, табак толченый Пихает в длинный нос иссохшею рукой. Пускай младой драгун усатый Поутру, сидя у окна, Стаканы сушит все до дна, С остатком утреннего сна Из трубки пенковой дым гонит сероватый. Пускай красавица шестидесяти лет, У граций в отпуску, и у любви в отставке У коей держится вся прелесть на подставке, У коей без морщин на теле места нет, Чаек в прикуску попивает, И с верным табаком печали забывает, Злословит, молится, зевает. А ты, прелестная! . . но если уж табак Так нравится тебе--о пыл воображенья! Ах! если, превращенный в прах, И в табакерке, в заточеньи, Я в персты нежные твои попасться мог, Тогда б в сердечном восхищеньи Рассыпался на грудь под шалевый платок И даже, может быть. . о сладость вожделенья ...До тайных прелестей, которых сам Эрот Запрятал за леса и горы, Чтоб не могли нескромны взоры Открыть вместилище божественных красот. Но что! мечта, мечта пустая. Не будет этого никак. Судьба завистливая злая! Ах, отчего я не табак! . ."
+     ],
+     "images": []
+    }
+   }
+  }
+ ],
+ "missing": []
+}
