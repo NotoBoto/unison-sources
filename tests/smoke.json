@@ -4,5 +4,11 @@
     "book": "Герой нашего времени (Лермонтов)",
     "expectLicense": "public-domain",
     "minChapters": 5
+  },
+  "librivox": {
+    "search": ["pride and prejudice", 1, { "lang": "en" }],
+    "book": "253",
+    "expectLicense": "public-domain",
+    "minChapters": 30
   }
 }

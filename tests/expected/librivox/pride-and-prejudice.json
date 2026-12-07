@@ -1,0 +1,404 @@
+{
+ "manifest": {
+  "id": "librivox",
+  "name": "LibriVox",
+  "version": "1.0.0",
+  "api": 1,
+  "lang": "en",
+  "site": "https://librivox.org",
+  "domains": [
+   "librivox.org",
+   "archive.org"
+  ],
+  "icon": "icons/librivox.png",
+  "content": [
+   "audio"
+  ],
+  "features": [
+   "popular",
+   "latest",
+   "search",
+   "filters",
+   "byUrl"
+  ],
+  "nsfw": false,
+  "studio": "none",
+  "browser": "never",
+  "rateLimit": {
+   "rps": 1,
+   "burst": 2
+  },
+  "login": null
+ },
+ "core": {
+  "version": "1.1.0"
+ },
+ "results": [
+  {
+   "fn": "filters",
+   "args": [],
+   "result": {
+    "ok": [
+     {
+      "id": "lang",
+      "title": "Язык",
+      "type": "select",
+      "options": [
+       {
+        "id": "en",
+        "title": "English"
+       },
+       {
+        "id": "ru",
+        "title": "Русский"
+       }
+      ],
+      "default": "en"
+     }
+    ]
+   }
+  },
+  {
+   "fn": "search",
+   "args": [
+    "pride and prejudice",
+    1,
+    {
+     "lang": "en"
+    }
+   ],
+   "result": {
+    "ok": {
+     "items": [
+      {
+       "id": "969",
+       "title": "Pride and Prejudice (version 5)",
+       "author": "Jane Austen",
+       "cover": "https://archive.org/services/img/pride_prejudice_1102_librivox"
+      },
+      {
+       "id": "4023",
+       "title": "Pride and Prejudice (version 4)",
+       "author": "Jane Austen",
+       "cover": "https://archive.org/services/img/prideandprejudice_1005_librivox"
+      },
+      {
+       "id": "1480",
+       "title": "Pride and Prejudice (version 3)",
+       "author": "Jane Austen",
+       "cover": "https://archive.org/services/img/pride_prejudice_krs_librivox"
+      },
+      {
+       "id": "254",
+       "title": "Pride and Prejudice (version 2)",
+       "author": "Jane Austen",
+       "cover": "https://archive.org/services/img/solo_pride_librivox"
+      },
+      {
+       "id": "6415",
+       "title": "Pride and Prejudice: A Play",
+       "author": "Mary Keith Medbery Mackaye",
+       "cover": "https://archive.org/services/img/prideandprejudice_1212_librivox"
+      },
+      {
+       "id": "5349",
+       "title": "Pride and Prejudice (version 6 dramatic reading)",
+       "author": "Jane Austen",
+       "cover": "https://archive.org/services/img/prideandprejudice_1107_librivox"
+      },
+      {
+       "id": "253",
+       "title": "Pride and Prejudice",
+       "author": "Jane Austen",
+       "cover": "https://archive.org/services/img/pride_and_prejudice_librivox"
+      }
+     ],
+     "hasNext": false
+    }
+   }
+  },
+  {
+   "fn": "details",
+   "args": [
+    "253"
+   ],
+   "result": {
+    "ok": {
+     "id": "253",
+     "title": "Pride and Prejudice",
+     "tags": [
+      "Romance"
+     ],
+     "status": "completed",
+     "url": "https://librivox.org/pride-and-prejudice-by-jane-austen/",
+     "license": "public-domain",
+     "author": "Jane Austen",
+     "cover": "https://archive.org/download/pride_and_prejudice_librivox/Pride_Prejudice_1104.jpg",
+     "description": "Pride and Prejudice is the most famous of Jane Austen’s novels, and its opening is one of the most famous lines in English literature - “It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife.” Its manuscript was first written between 1796 and 1797, and was initially called First Impressions, but was never published under that title. Following revisions it was published on 28 January 1813 by the same Mr. Egerton of the Military Library, Whitehall, who had brought out Sense and Sensibility. Like both its predecessor and Northanger Abbey, it was written at Steventon Rectory.\n(Summary from Wikipedia)\n\nЧитают: Chris Goringe, Kara Shallenberg (1969-2023), Kristen McQuillin, Maureen S. O'Brien, Gord Mackenzie, Mark Bradford и другие",
+     "lang": "en"
+    }
+   }
+  },
+  {
+   "fn": "chapters",
+   "args": [
+    "253"
+   ],
+   "result": {
+    "ok": [
+     {
+      "id": "124135",
+      "title": "Chapters 1-3",
+      "url": "https://librivox.org/pride-and-prejudice-by-jane-austen/",
+      "duration": 1132
+     },
+     {
+      "id": "124136",
+      "title": "Chapters 4-5",
+      "url": "https://librivox.org/pride-and-prejudice-by-jane-austen/",
+      "duration": 865
+     },
+     {
+      "id": "124137",
+      "title": "Chapter 6",
+      "url": "https://librivox.org/pride-and-prejudice-by-jane-austen/",
+      "duration": 777
+     },
+     {
+      "id": "124138",
+      "title": "Chapter 7",
+      "url": "https://librivox.org/pride-and-prejudice-by-jane-austen/",
+      "duration": 638
+     },
+     {
+      "id": "124139",
+      "title": "Chapter 8",
+      "url": "https://librivox.org/pride-and-prejudice-by-jane-austen/",
+      "duration": 819
+     },
+     {
+      "id": "124140",
+      "title": "Chapter 9",
+      "url": "https://librivox.org/pride-and-prejudice-by-jane-austen/",
+      "duration": 701
+     },
+     {
+      "id": "124141",
+      "title": "Chapters 10-11",
+      "url": "https://librivox.org/pride-and-prejudice-by-jane-austen/",
+      "duration": 1563
+     },
+     {
+      "id": "124142",
+      "title": "Chapters 12-13",
+      "url": "https://librivox.org/pride-and-prejudice-by-jane-austen/",
+      "duration": 901
+     },
+     {
+      "id": "124143",
+      "title": "Chapters 14-15",
+      "url": "https://librivox.org/pride-and-prejudice-by-jane-austen/",
+      "duration": 997
+     },
+     {
+      "id": "124144",
+      "title": "Chapters 16-17",
+      "url": "https://librivox.org/pride-and-prejudice-by-jane-austen/",
+      "duration": 1830
+     },
+     {
+      "id": "124145",
+      "title": "Chapters 18-19",
+      "url": "https://librivox.org/pride-and-prejudice-by-jane-austen/",
+      "duration": 2853
+     },
+     {
+      "id": "124146",
+      "title": "Chapter 20",
+      "url": "https://librivox.org/pride-and-prejudice-by-jane-austen/",
+      "duration": 750
+     },
+     {
+      "id": "124147",
+      "title": "Chapters 21-22",
+      "url": "https://librivox.org/pride-and-prejudice-by-jane-austen/",
+      "duration": 1643
+     },
+     {
+      "id": "124148",
+      "title": "Chapters 23-25",
+      "url": "https://librivox.org/pride-and-prejudice-by-jane-austen/",
+      "duration": 2269
+     },
+     {
+      "id": "124149",
+      "title": "Chapter 26",
+      "url": "https://librivox.org/pride-and-prejudice-by-jane-austen/",
+      "duration": 740
+     },
+     {
+      "id": "124150",
+      "title": "Chapter 27",
+      "url": "https://librivox.org/pride-and-prejudice-by-jane-austen/",
+      "duration": 419
+     },
+     {
+      "id": "124151",
+      "title": "Chapters 28-29",
+      "url": "https://librivox.org/pride-and-prejudice-by-jane-austen/",
+      "duration": 1590
+     },
+     {
+      "id": "124152",
+      "title": "Chapter 30",
+      "url": "https://librivox.org/pride-and-prejudice-by-jane-austen/",
+      "duration": 402
+     },
+     {
+      "id": "124153",
+      "title": "Chapter 31",
+      "url": "https://librivox.org/pride-and-prejudice-by-jane-austen/",
+      "duration": 526
+     },
+     {
+      "id": "124154",
+      "title": "Chapters 32-33",
+      "url": "https://librivox.org/pride-and-prejudice-by-jane-austen/",
+      "duration": 1140
+     },
+     {
+      "id": "124155",
+      "title": "Chapters 34-35",
+      "url": "https://librivox.org/pride-and-prejudice-by-jane-austen/",
+      "duration": 2158
+     },
+     {
+      "id": "124156",
+      "title": "Chapters 36-37",
+      "url": "https://librivox.org/pride-and-prejudice-by-jane-austen/",
+      "duration": 1414
+     },
+     {
+      "id": "124157",
+      "title": "Chapters 38-39",
+      "url": "https://librivox.org/pride-and-prejudice-by-jane-austen/",
+      "duration": 1030
+     },
+     {
+      "id": "124158",
+      "title": "Chapters 40-41",
+      "url": "https://librivox.org/pride-and-prejudice-by-jane-austen/",
+      "duration": 1677
+     },
+     {
+      "id": "124159",
+      "title": "Chapters 42-43",
+      "url": "https://librivox.org/pride-and-prejudice-by-jane-austen/",
+      "duration": 2624
+     },
+     {
+      "id": "124160",
+      "title": "Chapters 44-45",
+      "url": "https://librivox.org/pride-and-prejudice-by-jane-austen/",
+      "duration": 1470
+     },
+     {
+      "id": "124161",
+      "title": "Chapter 46",
+      "url": "https://librivox.org/pride-and-prejudice-by-jane-austen/",
+      "duration": 1191
+     },
+     {
+      "id": "124162",
+      "title": "Chapters 47-48",
+      "url": "https://librivox.org/pride-and-prejudice-by-jane-austen/",
+      "duration": 2320
+     },
+     {
+      "id": "124163",
+      "title": "Chapter 49",
+      "url": "https://librivox.org/pride-and-prejudice-by-jane-austen/",
+      "duration": 935
+     },
+     {
+      "id": "124164",
+      "title": "Chapters 50-51",
+      "url": "https://librivox.org/pride-and-prejudice-by-jane-austen/",
+      "duration": 1379
+     },
+     {
+      "id": "124165",
+      "title": "Chapters 52-53",
+      "url": "https://librivox.org/pride-and-prejudice-by-jane-austen/",
+      "duration": 2287
+     },
+     {
+      "id": "124166",
+      "title": "Chapter 54",
+      "url": "https://librivox.org/pride-and-prejudice-by-jane-austen/",
+      "duration": 632
+     },
+     {
+      "id": "124167",
+      "title": "Chapter 55",
+      "url": "https://librivox.org/pride-and-prejudice-by-jane-austen/",
+      "duration": 956
+     },
+     {
+      "id": "124168",
+      "title": "Chapters 56-57",
+      "url": "https://librivox.org/pride-and-prejudice-by-jane-austen/",
+      "duration": 1714
+     },
+     {
+      "id": "124169",
+      "title": "Chapter 58",
+      "url": "https://librivox.org/pride-and-prejudice-by-jane-austen/",
+      "duration": 908
+     },
+     {
+      "id": "124170",
+      "title": "Chapter 59",
+      "url": "https://librivox.org/pride-and-prejudice-by-jane-austen/",
+      "duration": 919
+     },
+     {
+      "id": "124171",
+      "title": "Chapters 60-61",
+      "url": "https://librivox.org/pride-and-prejudice-by-jane-austen/",
+      "duration": 1034
+     }
+    ]
+   }
+  },
+  {
+   "fn": "chapter",
+   "args": [
+    "253",
+    "124135"
+   ],
+   "result": {
+    "ok": {
+     "kind": "audio",
+     "url": "https://www.archive.org/download/pride_and_prejudice_librivox/prideandprejudice_01-03_austen_64kb.mp3",
+     "duration": 1132,
+     "mime": "audio/mpeg"
+    }
+   }
+  },
+  {
+   "fn": "chapter",
+   "args": [
+    "253",
+    "999"
+   ],
+   "result": {
+    "err": {
+     "code": "NOT_FOUND",
+     "message": "section 999 of 253"
+    }
+   }
+  }
+ ],
+ "missing": []
+}

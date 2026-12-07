@@ -1,0 +1,17 @@
+{
+  "id": "librivox",
+  "name": "LibriVox",
+  "version": "1.0.0",
+  "api": 1,
+  "lang": "en",
+  "site": "https://librivox.org",
+  "domains": ["librivox.org", "archive.org"],
+  "icon": "icons/librivox.png",
+  "content": ["audio"],
+  "features": ["popular", "latest", "search", "filters", "byUrl"],
+  "nsfw": false,
+  "studio": "none",
+  "browser": "never",
+  "rateLimit": { "rps": 1, "burst": 2 },
+  "login": null
+}

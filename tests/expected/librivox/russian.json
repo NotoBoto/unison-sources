@@ -1,0 +1,698 @@
+{
+ "manifest": {
+  "id": "librivox",
+  "name": "LibriVox",
+  "version": "1.0.0",
+  "api": 1,
+  "lang": "en",
+  "site": "https://librivox.org",
+  "domains": [
+   "librivox.org",
+   "archive.org"
+  ],
+  "icon": "icons/librivox.png",
+  "content": [
+   "audio"
+  ],
+  "features": [
+   "popular",
+   "latest",
+   "search",
+   "filters",
+   "byUrl"
+  ],
+  "nsfw": false,
+  "studio": "none",
+  "browser": "never",
+  "rateLimit": {
+   "rps": 1,
+   "burst": 2
+  },
+  "login": null
+ },
+ "core": {
+  "version": "1.1.0"
+ },
+ "results": [
+  {
+   "fn": "popular",
+   "args": [
+    1,
+    {
+     "lang": "ru"
+    }
+   ],
+   "result": {
+    "ok": {
+     "items": [
+      {
+       "id": "210",
+       "title": "Childhood",
+       "author": "Leo Tolstoy",
+       "cover": "https://archive.org/services/img/childhood_russian_librivox"
+      },
+      {
+       "id": "251",
+       "title": "Poezdka v Polesye",
+       "author": "Ivan Turgenev",
+       "cover": "https://archive.org/services/img/Poezdka_Polesye_librivox"
+      },
+      {
+       "id": "557",
+       "title": "Белые ночи - White Nights",
+       "author": "Fyodor Dostoevsky",
+       "cover": "https://archive.org/services/img/white_nights_librivox"
+      },
+      {
+       "id": "559",
+       "title": "Zapiski iz podpolya (Notes from the Underground)",
+       "author": "Fyodor Dostoevsky",
+       "cover": "https://archive.org/services/img/notes_underground_russian"
+      },
+      {
+       "id": "546",
+       "title": "Krasavitse",
+       "author": "Alexander Pushkin",
+       "cover": "https://archive.org/services/img/krasavitse-librivox"
+      },
+      {
+       "id": "2296",
+       "title": "Aesops Fables in Russian",
+       "author": "Aesop",
+       "cover": "https://archive.org/services/img/aesops_fables_russian_0905_librivox"
+      },
+      {
+       "id": "5767",
+       "title": "Woe from Wit:: Горе от ума",
+       "author": "Alexander Sergeyevich Griboedov",
+       "cover": "https://archive.org/services/img/woe_from_wit_ig_librivox"
+      },
+      {
+       "id": "11018",
+       "title": "Евгений Онегин (Eugene Onegin)",
+       "author": "Alexander Pushkin",
+       "cover": "https://archive.org/services/img/eugene_onegin_1801_librivox"
+      },
+      {
+       "id": "8641",
+       "title": "Повести покойного Ивана Петровича Белкина",
+       "author": "Alexander Pushkin",
+       "cover": "https://archive.org/services/img/belkintales_1406_librivox"
+      },
+      {
+       "id": "9515",
+       "title": "Ice March",
+       "author": "Roman Gul",
+       "cover": "https://archive.org/services/img/icemarch_1507_librivox"
+      },
+      {
+       "id": "2145",
+       "title": "Поэмы (Poems)",
+       "author": "Александр Пушкин",
+       "cover": "https://archive.org/services/img/poemi_1111_librivox"
+      },
+      {
+       "id": "9842",
+       "title": "Огненная Россия (Ognennaya Rossiya)",
+       "author": "Aleksey Mikhailovich Remizov",
+       "cover": "https://archive.org/services/img/ognennaya_rossiya_1507_librivox"
+      },
+      {
+       "id": "9989",
+       "title": "Избранные стихи и баллады",
+       "author": "Vasily Andreyevich Zhukovsky",
+       "cover": "https://archive.org/services/img/poems_and_ballads_1511_librivox"
+      },
+      {
+       "id": "9970",
+       "title": "Святочные рассказы",
+       "author": "Nikolai Leskov",
+       "cover": "https://archive.org/services/img/yuletide_stories_1812_librivox"
+      },
+      {
+       "id": "12256",
+       "title": "Дворянское гнездо",
+       "author": "Ivan Turgenev",
+       "cover": "https://archive.org/services/img/dvoryanskoegnezdo_1906_librivox"
+      },
+      {
+       "id": "15230",
+       "title": "Народные русские сказки (Russian Fairy Tales), Выпуск 1",
+       "author": "Alexander Nikolayevich Afanasyev, Александр Николаевич Афанасьев",
+       "cover": "https://archive.org/services/img/russianfairytales1_2007_librivox"
+      },
+      {
+       "id": "13881",
+       "title": "Святочные рассказы, том 2",
+       "author": "Nikolai Leskov",
+       "cover": "https://archive.org/services/img/yuletide_stories_2_1907_librivox"
+      },
+      {
+       "id": "13646",
+       "title": "Владислав Ходасевич, Стихи и Переводы",
+       "author": "Vladislav Khodasevich",
+       "cover": "https://archive.org/services/img/poetry_1902_librivox"
+      },
+      {
+       "id": "10587",
+       "title": "Конёк-Горбунок (The Humpbacked Horse)",
+       "author": "Pyotr Pavlovich Yershov",
+       "cover": "https://archive.org/services/img/konekgorbunok_1603_librivox"
+      },
+      {
+       "id": "9708",
+       "title": "Романтические Цветы, Шатер",
+       "author": "Nikolay Gumilyov",
+       "cover": "https://archive.org/services/img/poetry_gumilyov_1602_librivox"
+      },
+      {
+       "id": "8829",
+       "title": "Yaponskie Narodnye Skazki",
+       "author": "Александр Александрович Фёдоров-Давыдов - Aleksandr Fyodorov-Davydov",
+       "cover": "https://archive.org/services/img/yaponskienarodnyeskazki_1607_librivox"
+      },
+      {
+       "id": "15088",
+       "title": "Силуэты русских писателей, Выпуск 3",
+       "author": "Yuly Aykhenvald",
+       "cover": "https://archive.org/services/img/silhouettesrussianwriters_issue3_2006_librivox"
+      },
+      {
+       "id": "10868",
+       "title": "Portraits of Russian Poets",
+       "author": "Ilya Ehrenburg",
+       "cover": "https://archive.org/services/img/portraitsrussianpoets_1612_librivox"
+      },
+      {
+       "id": "11365",
+       "title": "Pассказы для детей и взрослых (Short Stories for Children and Adults)",
+       "author": "Vsevolod Garshin",
+       "cover": "https://archive.org/services/img/shortstories_childrenadults_1801_librivox"
+      },
+      {
+       "id": "13240",
+       "title": "Обрыв",
+       "author": "Ivan Goncharov",
+       "cover": "https://archive.org/services/img/obryv_1906_librivox"
+      },
+      {
+       "id": "13744",
+       "title": "На краю света (On the Edge of the World)",
+       "author": "Nikolai Leskov",
+       "cover": "https://archive.org/services/img/on_the_edge_of_the_world_1902_librivox"
+      },
+      {
+       "id": "7531",
+       "title": "Евреи и Россия (Jews and Russia)",
+       "author": "Vladimir Jabotinsky",
+       "cover": "https://archive.org/services/img/jews_russia_1304_librivox"
+      },
+      {
+       "id": "15317",
+       "title": "Стихи (Poems)",
+       "author": "Dmitry Venevitinov",
+       "cover": "https://archive.org/services/img/poems_2204_librivox"
+      },
+      {
+       "id": "17538",
+       "title": "Чортова кукла",
+       "author": "Зинаида Гиппиус",
+       "cover": "https://archive.org/services/img/chortova_kukla_2211_librivox"
+      },
+      {
+       "id": "14567",
+       "title": "Силуэты русских писателей, Выпуск 1",
+       "author": "Yuly Aykhenvald",
+       "cover": "https://archive.org/services/img/silhouettes_2003_librivox"
+      }
+     ],
+     "hasNext": true
+    }
+   }
+  },
+  {
+   "fn": "popular",
+   "args": [
+    2,
+    {
+     "lang": "ru"
+    }
+   ],
+   "result": {
+    "ok": {
+     "items": [
+      {
+       "id": "15437",
+       "title": "Through the Literature / Сквозь литературу",
+       "author": "Boris Eikhenbaum/Борис Михайлович Эйхенбаум",
+       "cover": "https://archive.org/services/img/throughtheliterature_2101_librivox"
+      },
+      {
+       "id": "13577",
+       "title": "Раковина (The Conch)",
+       "author": "Georgy Arkadyevich Shengeli",
+       "cover": "https://archive.org/services/img/the_conch_2001_librivox"
+      },
+      {
+       "id": "14915",
+       "title": "Силуэты русских писателей. Выпуск 2",
+       "author": "Yuly Aykhenvald",
+       "cover": "https://archive.org/services/img/silhouettes_russianwriters2_2004_librivox"
+      },
+      {
+       "id": "18540",
+       "title": "Кипарисовый ларец (Juniper Coffret)",
+       "author": "Innokenty Annensky",
+       "cover": "https://archive.org/services/img/junipercoffret_2302_librivox"
+      },
+      {
+       "id": "13866",
+       "title": "К синей звезде",
+       "author": "Nikolay Gumilyov",
+       "cover": "https://archive.org/services/img/bluestar_1903_librivox"
+      },
+      {
+       "id": "13624",
+       "title": "Град",
+       "author": "Николай Оцуп",
+       "cover": "https://archive.org/services/img/grad_1901_librivox"
+      },
+      {
+       "id": "19789",
+       "title": "Short Stories / Рассказы",
+       "author": "Octave Mirbeau",
+       "cover": "https://archive.org/services/img/mirbeaustories_2402_librivox"
+      },
+      {
+       "id": "15307",
+       "title": "Народные русские сказки (Russian Fairy Tales), Выпуск 2",
+       "author": "Alexander Nikolayevich Afanasyev, Александр Николаевич Афанасьев",
+       "cover": "https://archive.org/services/img/russianfairytales2_2103_librivox"
+      },
+      {
+       "id": "6467",
+       "title": "Учение Христа, изложенное для детей",
+       "author": "Leo Tolstoy",
+       "cover": "https://archive.org/services/img/teachingsofchrist_1204_librivox"
+      },
+      {
+       "id": "17392",
+       "title": "pesnogajavate Песнь о Гайавате (The Song of Hiawatha)",
+       "author": "Henry Wadsworth Longfellow",
+       "cover": "https://archive.org/services/img/song_of_hiawatha_2207_librivox"
+      },
+      {
+       "id": "15364",
+       "title": "Аграфена",
+       "author": "Boris Zaytsev",
+       "cover": "https://archive.org/services/img/agrafena_2007_librivox"
+      },
+      {
+       "id": "15797",
+       "title": "Childhood - Детство (version 2)",
+       "author": "Leo Tolstoy",
+       "cover": "https://archive.org/services/img/childhood_2312_librivox"
+      },
+      {
+       "id": "18095",
+       "title": "Белая стая. Часть 1-я",
+       "author": "Anna Akhmatova",
+       "cover": "https://archive.org/services/img/belayastaya1_2406_librivox"
+      },
+      {
+       "id": "8982",
+       "title": "Дубровский (Dubrovsky)",
+       "author": "Alexander Pushkin",
+       "cover": "https://archive.org/services/img/dubrovsky_1411_librivox"
+      },
+      {
+       "id": "13605",
+       "title": "УШКУЙНИКИ, альманах",
+       "author": "Нина Берберова",
+       "cover": "https://archive.org/services/img/ushkuiniks_1903_librivox"
+      },
+      {
+       "id": "17425",
+       "title": "Избранные (Из жизни маленьких людей)",
+       "author": "שלום עליכם Sholem Aleichem",
+       "cover": "https://archive.org/services/img/izbrannye_2212_librivox"
+      },
+      {
+       "id": "15766",
+       "title": "Человек в футляре",
+       "author": "Anton Chekhov",
+       "cover": "https://archive.org/services/img/chelovek_2103_librivox"
+      },
+      {
+       "id": "20664",
+       "title": "Белая стая. Часть 2-я",
+       "author": "Anna Akhmatova",
+       "cover": "https://archive.org/services/img/belayastaya2_2408_librivox"
+      },
+      {
+       "id": "17122",
+       "title": "Прозрачность (Transparency)",
+       "author": "Vyacheslav Ivanov",
+       "cover": "https://archive.org/services/img/transparency_2112_librivox"
+      },
+      {
+       "id": "10916",
+       "title": "Ocherki proshlago : razskazy",
+       "author": "Lev Osipovich Levanda",
+       "cover": "https://archive.org/services/img/ocherkiproshlagorazskazy_1806_librivox"
+      },
+      {
+       "id": "15349",
+       "title": "Вехи-Сборник статей о русской интеллигенции (Vekhi)",
+       "author": "Peter Struve; Mikhail Gershenzon; Nikolai Berdyaev; Sergei Bulgakov; Aron Lande; Bogdan Kistyakovski; Semyon Frank",
+       "cover": "https://archive.org/services/img/vekhi_2011_librivox"
+      },
+      {
+       "id": "16181",
+       "title": "Очерки о национализме. Essays on Nationalism",
+       "author": "Ze'ev Jabotinsky",
+       "cover": "https://archive.org/services/img/essays_on_nationalism_2107_librivox"
+      },
+      {
+       "id": "8692",
+       "title": "Predlozhenie",
+       "author": "Anton Chekhov",
+       "cover": "https://archive.org/services/img/predlozhenie_1404_librivox"
+      },
+      {
+       "id": "8096",
+       "title": "Записки охотника (Zapiski Okhotnika)",
+       "author": "Ivan Turgenev",
+       "cover": "https://archive.org/services/img/zapiskiohotnika_2409_librivox"
+      },
+      {
+       "id": "15182",
+       "title": "Перед закатом / Before the Sunset",
+       "author": "Mirra Lokhvitskaya",
+       "cover": "https://archive.org/services/img/beforethesunset_2007_librivox"
+      },
+      {
+       "id": "15342",
+       "title": "Лирика. Стихи об Италии.",
+       "author": "Sergey Shervinsky",
+       "cover": "https://archive.org/services/img/lirika_2007_librivox"
+      },
+      {
+       "id": "18568",
+       "title": "Избранные Разсказы / Selected Stories",
+       "author": "Evgeny Chirikov",
+       "cover": "https://archive.org/services/img/selectedstories_2302_librivox"
+      },
+      {
+       "id": "15222",
+       "title": "Стихотворения П. Верлена в переводе В. Брюсова (Translated by Valery Bryusov)",
+       "author": "Paul-Marie Verlaine",
+       "cover": "https://archive.org/services/img/poemsvalerybryusov_2007_librivox"
+      },
+      {
+       "id": "17147",
+       "title": "Авантюристы гражданской войны",
+       "author": "A. Vetlugin",
+       "cover": "https://archive.org/services/img/avanturisty_2201_librivox"
+      },
+      {
+       "id": "13335",
+       "title": "Лампада",
+       "author": "Georgy Ivanov",
+       "cover": "https://archive.org/services/img/lampada_1810_librivox"
+      }
+     ],
+     "hasNext": true
+    }
+   }
+  },
+  {
+   "fn": "details",
+   "args": [
+    "557"
+   ],
+   "result": {
+    "ok": {
+     "id": "557",
+     "title": "Белые ночи (White Nights)",
+     "tags": [
+      "Published 1800 -1900"
+     ],
+     "status": "completed",
+     "url": "https://librivox.org/white-nights-by-fyodor-dostoevsky/",
+     "license": "public-domain",
+     "author": "Fyodor Dostoyevsky",
+     "cover": "https://archive.org/download/white_nights_librivox/White_Nights_1104.jpg",
+     "description": "Belye Nochi ”White Nights” by Fyodor Dostoyevsky. In this small story (though author states this is a sentimental novel) author describes in his traditional and particular way the internal world of one young lonely person.\nThe hero’s 26 years old man, who is oriented into his internal world, who’s rather shy, and thus is in real demand of a soulful conversations and love. The action takes place in the city of a real and deep sentiments and romance — Saint Petersburg, the most romantic and European city in Russia. Not only the location is important, but also a time of a day: all actions in the story take place in evening and night time — the famous time of white nights.\nOnce, hero is going out to have a little daily promenade alone and he occasionally meets an attractive and lovely woman on evening streets of Saint Petersburg. Can he fell in love with her? Can they estimate the value of this relationship? Can they lead a happy life in this city of lonely hearts? You will know the answers on all these questions if you read or listen to a story.\n(Summary written by Yakovlev Valery)\n\nЧитают: Yakovlev Valery",
+     "lang": "ru"
+    }
+   }
+  },
+  {
+   "fn": "chapters",
+   "args": [
+    "557"
+   ],
+   "result": {
+    "ok": [
+     {
+      "id": "128913",
+      "title": "First Night",
+      "url": "https://librivox.org/white-nights-by-fyodor-dostoevsky/",
+      "duration": 1496
+     },
+     {
+      "id": "128914",
+      "title": "Second Night - Part 1",
+      "url": "https://librivox.org/white-nights-by-fyodor-dostoevsky/",
+      "duration": 1419
+     },
+     {
+      "id": "128915",
+      "title": "Second Night - Part 2",
+      "url": "https://librivox.org/white-nights-by-fyodor-dostoevsky/",
+      "duration": 545
+     },
+     {
+      "id": "128916",
+      "title": "History of Nastenka",
+      "url": "https://librivox.org/white-nights-by-fyodor-dostoevsky/",
+      "duration": 1247
+     },
+     {
+      "id": "128917",
+      "title": "Third Night",
+      "url": "https://librivox.org/white-nights-by-fyodor-dostoevsky/",
+      "duration": 873
+     },
+     {
+      "id": "128918",
+      "title": "Fourth Night",
+      "url": "https://librivox.org/white-nights-by-fyodor-dostoevsky/",
+      "duration": 1155
+     },
+     {
+      "id": "128919",
+      "title": "Morning",
+      "url": "https://librivox.org/white-nights-by-fyodor-dostoevsky/",
+      "duration": 352
+     }
+    ]
+   }
+  },
+  {
+   "fn": "latest",
+   "args": [
+    1
+   ],
+   "result": {
+    "ok": {
+     "items": [
+      {
+       "id": "22579",
+       "title": "Short Ghost and Horror Collection 082",
+       "author": "Various",
+       "cover": "https://archive.org/services/img/ghohor082_2612_librivox"
+      },
+      {
+       "id": "23084",
+       "title": "Olivia in the Autumn",
+       "author": "Madison Cawein",
+       "cover": "https://archive.org/services/img/oliviaintheautumn_2612.poem_librivox"
+      },
+      {
+       "id": "23101",
+       "title": "Silent Hour",
+       "author": "Rainer Maria Rilke",
+       "cover": "https://archive.org/services/img/silenthour_2612.poem_librivox"
+      },
+      {
+       "id": "22922",
+       "title": "Modeste Mignon (Version 2)",
+       "author": "Honoré de Balzac",
+       "cover": "https://archive.org/services/img/modestemignon_2612_librivox"
+      },
+      {
+       "id": "22566",
+       "title": "Historical Miniatures",
+       "author": "August Strindberg",
+       "cover": "https://archive.org/services/img/historicalminiatures_2612_librivox"
+      },
+      {
+       "id": "22989",
+       "title": "Ibrahim Pasha: Grand Vizir of Suleiman the Magnificent",
+       "author": "Hester Donaldson Jenkins",
+       "cover": "https://archive.org/services/img/ibrahimpasha_2612_librivox"
+      },
+      {
+       "id": "21666",
+       "title": "The Cambridge Medieval History, Volume 05, The Contest of Empire and Papacy",
+       "author": "Various",
+       "cover": "https://archive.org/services/img/cambridgemedievalhistoryv05_2612_librivox"
+      },
+      {
+       "id": "22533",
+       "title": "American History and Its Geographic Conditions",
+       "author": "Ellen Churchill Semple",
+       "cover": "https://archive.org/services/img/americanhistoryandgeographicconditions_2612_librivox"
+      },
+      {
+       "id": "23038",
+       "title": "The Furthest Fury",
+       "author": "Carolyn Wells",
+       "cover": "https://archive.org/services/img/furthestfury_2612_librivox"
+      },
+      {
+       "id": "22385",
+       "title": "Captain Billy's Whiz Bang, Vol. 3, No. 33, May, 1922",
+       "author": "W. H. Fawcett",
+       "cover": "https://archive.org/services/img/whizbangv3n33_2612_librivox"
+      },
+      {
+       "id": "21844",
+       "title": "Studies in the Psychology of Sex, Volume 5",
+       "author": "Havelock Ellis",
+       "cover": "https://archive.org/services/img/psychologyofsexvolume5_2612_librivox"
+      },
+      {
+       "id": "21890",
+       "title": "The Book of Christmas",
+       "author": "Thomas K. Hervey",
+       "cover": "https://archive.org/services/img/bookofchristmas_2612_librivox"
+      },
+      {
+       "id": "22871",
+       "title": "A Pluralistic Universe",
+       "author": "William James",
+       "cover": "https://archive.org/services/img/pluralisticuniverse_2612_librivox"
+      },
+      {
+       "id": "22602",
+       "title": "Invincible Minnie",
+       "author": "Elisabeth Sanxay Holding",
+       "cover": "https://archive.org/services/img/invincibleminnie_2612_librivox"
+      },
+      {
+       "id": "23039",
+       "title": "Short Poetry Collection 282",
+       "author": "Various",
+       "cover": "https://archive.org/services/img/spc282_2612_librivox"
+      },
+      {
+       "id": "22997",
+       "title": "Loose Ladies",
+       "author": "Viña Delmar",
+       "cover": "https://archive.org/services/img/looseladies_2611_librivox"
+      },
+      {
+       "id": "22978",
+       "title": "Dust of New York",
+       "author": "Konrad Bercovici",
+       "cover": "https://archive.org/services/img/dustofnewyork_2611_librivox"
+      },
+      {
+       "id": "22863",
+       "title": "The Youngest Girl in the Fifth",
+       "author": "Angela Brazil",
+       "cover": "https://archive.org/services/img/youngestgirlinthefifth_2611_librivox"
+      },
+      {
+       "id": "23083",
+       "title": "Time",
+       "author": "Olaf Stapledon",
+       "cover": "https://archive.org/services/img/time_2611.poem_librivox"
+      },
+      {
+       "id": "23040",
+       "title": "Selected Articles on Child Labor",
+       "author": "Edna D. Bullock",
+       "cover": "https://archive.org/services/img/selectedarticleschildlabor_2611_librivox"
+      },
+      {
+       "id": "22052",
+       "title": "In Morocco",
+       "author": "Edith Wharton",
+       "cover": "https://archive.org/services/img/inmorocco_2611_2611_librivox"
+      },
+      {
+       "id": "23001",
+       "title": "A New And Accurate Description Of The Coast Of Guinea, Divided Into The Gold, The Slave, And The Ivory Coasts (selected letters)",
+       "author": "Willem Bosman",
+       "cover": "https://archive.org/services/img/coastofguinea_2611_librivox"
+      },
+      {
+       "id": "22165",
+       "title": "Stories from the Oxford and Cambridge Magazine",
+       "author": "Various",
+       "cover": "https://archive.org/services/img/storiesoxfordcambridgemag_2611_2611_librivox"
+      },
+      {
+       "id": "23080",
+       "title": "Portrait of a Dog",
+       "author": "Mazo De la Roche",
+       "cover": "https://archive.org/services/img/portraitofadog_2611_librivox"
+      },
+      {
+       "id": "22813",
+       "title": "Preparation for Death",
+       "author": "St. Alphonsus Liguori",
+       "cover": "https://archive.org/services/img/preparationfordeath_2611_librivox"
+      },
+      {
+       "id": "22916",
+       "title": "The Lesser Parables of Our Lord",
+       "author": "William Arnot",
+       "cover": "https://archive.org/services/img/lesserparablesofourlord_2611_librivox"
+      },
+      {
+       "id": "23014",
+       "title": "Mr. Blake's Walking-Stick (Dramatic Reading)",
+       "author": "Edward Eggleston",
+       "cover": "https://archive.org/services/img/walkingstick_2611_librivox"
+      },
+      {
+       "id": "22942",
+       "title": "Household Words Issue 18",
+       "author": "Charles Dickens",
+       "cover": "https://archive.org/services/img/householdwords18_2611_librivox"
+      },
+      {
+       "id": "22734",
+       "title": "Household Words Issue 12",
+       "author": "Charles Dickens",
+       "cover": "https://archive.org/services/img/householdwords12_2611_librivox"
+      },
+      {
+       "id": "22360",
+       "title": "The Platonick Lady",
+       "author": "Susanna Centlivre",
+       "cover": "https://archive.org/services/img/theplatonicklady_2611_librivox"
+      }
+     ],
+     "hasNext": true
+    }
+   }
+  }
+ ],
+ "missing": []
+}

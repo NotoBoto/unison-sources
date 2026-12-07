@@ -1,0 +1,84 @@
+{
+ "manifest": {
+  "id": "librivox",
+  "name": "LibriVox",
+  "version": "1.0.0",
+  "api": 1,
+  "lang": "en",
+  "site": "https://librivox.org",
+  "domains": [
+   "librivox.org",
+   "archive.org"
+  ],
+  "icon": "icons/librivox.png",
+  "content": [
+   "audio"
+  ],
+  "features": [
+   "popular",
+   "latest",
+   "search",
+   "filters",
+   "byUrl"
+  ],
+  "nsfw": false,
+  "studio": "none",
+  "browser": "never",
+  "rateLimit": {
+   "rps": 1,
+   "burst": 2
+  },
+  "login": null
+ },
+ "core": {
+  "version": "1.1.0"
+ },
+ "results": [
+  {
+   "fn": "bookIdFromUrl",
+   "args": [
+    "https://librivox.org/pride-and-prejudice-by-jane-austen/"
+   ],
+   "result": {
+    "ok": "253"
+   }
+  },
+  {
+   "fn": "bookIdFromUrl",
+   "args": [
+    "https://archive.org/details/pride_and_prejudice_librivox"
+   ],
+   "result": {
+    "ok": "253"
+   }
+  },
+  {
+   "fn": "bookIdFromUrl",
+   "args": [
+    "https://librivox.org/api/feed/audiobooks/?id=253&format=json"
+   ],
+   "result": {
+    "ok": "253"
+   }
+  },
+  {
+   "fn": "bookIdFromUrl",
+   "args": [
+    "https://librivox.org/search?q=austen"
+   ],
+   "result": {
+    "ok": null
+   }
+  },
+  {
+   "fn": "bookIdFromUrl",
+   "args": [
+    "https://example.com/book/1"
+   ],
+   "result": {
+    "ok": null
+   }
+  }
+ ],
+ "missing": []
+}
