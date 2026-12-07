@@ -7,6 +7,7 @@
 //   <lang>/popular.json      the same records, most downloaded first
 // A key is the first 3 letters of a word ("pri" for "prejudice"; a 2-letter word gives "xx_"). Keys whose file would
 // be too big are split by the 4th letter; meta.json lists them. Letters outside a–z, 0–9 are written as "u" + 4 hex.
+// A key named like a Windows device (aux, con, nul, prn, com1–9, lpt1–9) gets "_": Windows cannot read or copy aux.json.
 
 export type CatalogRecord = [number, string, string, string];   // id, title, authors, year of release on PG
 
@@ -34,13 +35,22 @@ export function words(s: string): string[] {
 
 const enc = (chars: string[]) => chars.map((c) => (/^[a-z0-9]$/.test(c) ? c : "u" + c.codePointAt(0)!.toString(16).padStart(4, "0"))).join("");
 
-/** The file a word lives in; [split] are the 3-letter keys split further by the 4th letter. */
+const DEVICE = /^(con|prn|aux|nul|com[1-9]|lpt[1-9])$/;
+const file = (k: string) => (DEVICE.test(k) ? k + "_" : k);
+
+/** The 3-letter key of a word, as meta.json lists the split ones ("con", never "con_"). */
+export function key3(word: string): string {
+  const cs = Array.from(word);
+  return cs.length >= 3 ? enc(cs.slice(0, 3)) : enc(cs) + "_";
+}
+
+/** The file a word lives in; [split] are the 3-letter keys ([key3]) split further by the 4th letter. */
 export function keyOf(word: string, split: ReadonlySet<string> | readonly string[]): string {
   const cs = Array.from(word);
-  const k3 = cs.length >= 3 ? enc(cs.slice(0, 3)) : enc(cs) + "_";
+  const k3 = key3(word);
   const isSplit = Array.isArray(split) ? (split as readonly string[]).includes(k3) : (split as ReadonlySet<string>).has(k3);
-  if (!isSplit || cs.length < 3) return k3;
-  return cs.length >= 4 ? enc(cs.slice(0, 4)) : k3 + "_";
+  if (!isSplit || cs.length < 3) return file(k3);
+  return cs.length >= 4 ? file(enc(cs.slice(0, 4))) : k3 + "_";
 }
 
 /** "Tolstoy, Leo, graf, 1828-1910; Maude, Louise, 1855-1939 [Translator]" → "Leo Tolstoy" (authors only, first name first). */

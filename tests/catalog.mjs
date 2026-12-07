@@ -37,6 +37,13 @@ await check("words: folded, no stop words, no numbers; keys ASCII", () => {
   assert.equal(lib.keyOf("william", ["wil"]), "will");
   assert.equal(lib.keyOf("wil", ["wil"]), "wil_");
   assert.equal(lib.keyOf("ox", ["ox_"]), "ox_");
+  // names Windows keeps for devices cannot be files there (aux.json): such keys get "_"
+  assert.equal(lib.keyOf("auxiliary", []), "aux_");
+  assert.equal(lib.keyOf("nullification", []), "nul_");
+  assert.equal(lib.keyOf("con", ["con"]), "con_");
+  assert.equal(lib.keyOf("com1x", ["com"]), "com1_");
+  assert.equal(lib.keyOf("console", ["con"]), "cons");
+  assert.equal(lib.key3("console"), "con");
 });
 
 await check("records: texts only, each listed language, sorted by title", () => {

@@ -74,7 +74,7 @@ export function indexLang(records, lib) {
   const size = (recs) => recs.reduce((n, r) => n + JSON.stringify(r).length + 1, 2);
   const by3 = new Map();
   for (const r of records) {
-    const ks = new Set(lib.recordWords(r).map((w) => lib.keyOf(w, [])));
+    const ks = new Set(lib.recordWords(r).map((w) => lib.key3(w)));
     for (const k of ks) { if (!by3.has(k)) by3.set(k, []); by3.get(k).push(r); }
   }
   const split = [...by3.entries()].filter(([, recs]) => size(recs) > SPLIT_BYTES).map(([k]) => k).sort();
