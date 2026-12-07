@@ -173,9 +173,15 @@ function headingText(html: string): string {
   return normalizeSpaces(DomUtils.textContent(parseDocument(clean(html), { decodeEntities: true })));
 }
 
-const hasProse = (seg: string, heading: string) => {
-  const t = seg.replace(/<[^>]*>/g, " ").replace(/&[a-z#0-9]+;/gi, "x").replace(/\s+/g, " ").trim();
-  return /<p\b/i.test(seg) && t.length - heading.length > 120;
+/** A chapter has paragraphs and some text besides its heading. Only its beginning is looked at: a book is up to
+ *  several MB, and three replaces over every chapter took most of the time on a phone's small core. */
+const PARA = /<p\b/gi;
+const hasProse = (body: string, start: number, end: number, heading: string) => {
+  PARA.lastIndex = start;
+  const p = PARA.exec(body);
+  if (!p || p.index >= end) return false;
+  const t = body.slice(start, Math.min(end, start + 8000)).replace(/<[^>]*>/g, " ").replace(/&[a-z#0-9]+;/gi, "x").replace(/\s+/g, " ").trim();
+  return t.length - heading.length > 120;
 };
 
 /** "STORY No. I." + "HOW THE HARE…" → "STORY No. I. HOW THE HARE…"; "BOOK ONE" + "CHAPTER I" → "BOOK ONE. CHAPTER I". */
@@ -191,13 +197,13 @@ function starts(body: string): number[] {
   return [];
 }
 
-function segments(html: string, bookTitle: string, lang: string): { body: string; segs: Seg[] } {
-  const body = bookBody(html);
+/** Chapters of the book's body; with [stopAt], the scan ends at that chapter (chapter() needs only it). */
+function segments(body: string, bookTitle: string, lang: string, stopAt?: string): Seg[] {
   const st = starts(body);
   // a book in one piece is named by its first heading (the <title> of old editions is a transliteration)
   const whole = () => {
     const h = /<h([1-3])\b[\s\S]*?<\/h\1\s*>/i.exec(body.slice(0, 20000));
-    return { body, segs: [{ id: "all", title: (h && headingText(h[0])) || bookTitle, start: 0, end: body.length }] };
+    return [{ id: "all", title: (h && headingText(h[0])) || bookTitle, start: 0, end: body.length }];
   };
   if (!st.length) return whole();
   const segs: Seg[] = [];
@@ -206,13 +212,13 @@ function segments(html: string, bookTitle: string, lang: string): { body: string
   let volume: string | undefined;
   for (let i = 0; i < st.length; i++) {
     const start = st[i], end = i + 1 < st.length ? st[i + 1] : body.length;
-    const seg = body.slice(start, end);
-    const hm = /<h([1-4])\b[\s\S]*?<\/h\1>/i.exec(seg.slice(0, 4000));
-    const idm = /\bid\s*=\s*["']([^"']+)["']/.exec(seg.slice(0, hm ? hm.index + hm[0].length : 1500));
+    const head = body.slice(start, Math.min(end, start + 4000));
+    const hm = /<h([1-4])\b[\s\S]*?<\/h\1>/i.exec(head);
+    const idm = /\bid\s*=\s*["']([^"']+)["']/.exec(head.slice(0, hm ? hm.index + hm[0].length : 1500));
     // a heading drawn as a picture leaves no text; an anchor like "PREFACE" or "LIST_OF_ILLUSTRATIONS" still names it
     const heading = (hm ? headingText(hm[0]) : "") || (idm && /^[A-Za-z][A-Za-z_]{3,}$/.test(idm[1]) ? idm[1].replace(/_/g, " ") : "");
     if (heading && SKIP.test(heading)) continue;
-    if (!hasProse(seg, heading)) {
+    if (!hasProse(body, start, end, heading)) {
       if (heading) { if (VOLUME.test(heading)) { volume = heading; pending = []; } else pending.push(heading); }
       continue;
     }
@@ -224,9 +230,9 @@ function segments(html: string, bookTitle: string, lang: string): { body: string
     const s: Seg = { id, title, start, end };
     if (volume) s.volume = volume;
     segs.push(s);
+    if (id === stopAt) break;
   }
-  if (!segs.length) return whole();
-  return { body, segs };
+  return segs.length ? segs : whole();
 }
 
 const langOfText = (s: string): Lang => {
@@ -270,9 +276,10 @@ definePlugin(manifest as Manifest, {
 
   async chapters(id): Promise<ChapterStub[]> {
     const { html } = await bookHtml(id);
-    const lang = langOfText(bookBody(html));
+    const body = bookBody(html);
+    const lang = langOfText(body);
     const url = `https://www.gutenberg.org/ebooks/${id}`;
-    return segments(html, htmlTitle(html, id), lang).segs.map((s) => {
+    return segments(body, htmlTitle(html, id), lang).map((s) => {
       const c: ChapterStub = { id: s.id, title: s.title, url };
       if (s.volume) c.volume = s.volume;
       return c;
@@ -283,7 +290,7 @@ definePlugin(manifest as Manifest, {
     const { html, url } = await bookHtml(id);
     const body = bookBody(html);
     const lang = langOfText(body);
-    const { segs } = segments(html, htmlTitle(html, id), lang);
+    const segs = segments(body, htmlTitle(html, id), lang, chapterId);
     const s = segs.find((x) => x.id === chapterId);
     if (!s) fail("NOT_FOUND", `chapter ${chapterId} of book ${id}`);
     const part = clean(body.slice(s.start, s.end));
