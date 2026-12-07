@@ -1,8 +1,11 @@
 name: Publish
 # Builds the plugins, signs index.json with the ed25519 key and publishes site/ to GitHub Pages (§6, §19.3).
+# The deploy replaces the whole site, so it always carries the compact Gutenberg catalog (§19.6): rebuilt from
+# Project Gutenberg's CSV once a week (and on a manual run), reused from the published copy on other pushes.
 on:
   push:
     branches: [main]
+  schedule: [{ cron: "15 4 * * 1" }]
   workflow_dispatch:
 
 permissions:
@@ -34,6 +37,15 @@ jobs:
         run: |
           node scripts/build.mjs
           test -s site/index.json.sig
+      - name: Gutenberg catalog
+        if: steps.key.outputs.ok == 'true'
+        run: |
+          if [ "${{ github.event_name }}" = "push" ]; then
+            node scripts/gutenberg-catalog.mjs reuse || node scripts/gutenberg-catalog.mjs build
+          else
+            node scripts/gutenberg-catalog.mjs build || node scripts/gutenberg-catalog.mjs reuse
+          fi
+          test -s site/data/gutenberg/meta.json
       - if: steps.key.outputs.ok == 'true'
         uses: actions/upload-pages-artifact@v3
         with: { path: site }

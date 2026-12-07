@@ -7,7 +7,8 @@
   "scripts": {
     "typecheck": "tsc --noEmit",
     "build": "node scripts/build.mjs",
-    "test": "node tests/unit.mjs && node tests/golden.mjs",
+    "test": "node tests/unit.mjs && node tests/catalog.mjs && node tests/golden.mjs",
+    "gutenberg-catalog": "node scripts/gutenberg-catalog.mjs",
     "golden": "node tests/golden.mjs",
     "golden:update": "node tests/golden.mjs --update",
     "record": "node scripts/record.mjs",
