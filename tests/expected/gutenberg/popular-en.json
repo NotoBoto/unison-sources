@@ -1,0 +1,417 @@
+{
+ "manifest": {
+  "id": "gutenberg",
+  "name": "Project Gutenberg",
+  "version": "1.0.0",
+  "api": 1,
+  "lang": "en",
+  "site": "https://www.gutenberg.org",
+  "domains": [
+   "notoboto.github.io",
+   "mirror.csclub.uwaterloo.ca",
+   "mirrors.xmission.com",
+   "gutenberg.pglaf.org",
+   "aleph.pglaf.org"
+  ],
+  "icon": "icons/gutenberg.png",
+  "content": [
+   "text"
+  ],
+  "features": [
+   "popular",
+   "search",
+   "filters",
+   "byUrl"
+  ],
+  "nsfw": false,
+  "studio": "none",
+  "browser": "never",
+  "rateLimit": {
+   "rps": 1,
+   "burst": 2
+  },
+  "login": null
+ },
+ "core": {
+  "version": "1.1.0"
+ },
+ "results": [
+  {
+   "fn": "popular",
+   "args": [
+    1,
+    {
+     "lang": "en"
+    }
+   ],
+   "result": {
+    "ok": {
+     "items": [
+      {
+       "id": "1342",
+       "title": "Pride and Prejudice",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/1342/pg1342.cover.small.jpg",
+       "author": "Jane Austen"
+      },
+      {
+       "id": "84",
+       "title": "Frankenstein; or, The modern Prometheus",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/84/pg84.cover.small.jpg",
+       "author": "Mary Wollstonecraft Shelley"
+      },
+      {
+       "id": "2701",
+       "title": "Moby Dick; Or, The Whale",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/2701/pg2701.cover.small.jpg",
+       "author": "Herman Melville"
+      },
+      {
+       "id": "11",
+       "title": "Alice's Adventures in Wonderland",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/11/pg11.cover.small.jpg",
+       "author": "Lewis Carroll"
+      },
+      {
+       "id": "1661",
+       "title": "The Adventures of Sherlock Holmes",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/1661/pg1661.cover.small.jpg",
+       "author": "Arthur Conan Doyle"
+      },
+      {
+       "id": "37683",
+       "title": "Chambers's Twentieth Century Dictionary (part 1 of 4: A-D)",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/37683/pg37683.cover.small.jpg"
+      },
+      {
+       "id": "1513",
+       "title": "Romeo and Juliet",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/1513/pg1513.cover.small.jpg",
+       "author": "William Shakespeare"
+      },
+      {
+       "id": "345",
+       "title": "Dracula",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/345/pg345.cover.small.jpg",
+       "author": "Bram Stoker"
+      },
+      {
+       "id": "100",
+       "title": "The Complete Works of William Shakespeare",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/100/pg100.cover.small.jpg",
+       "author": "William Shakespeare"
+      },
+      {
+       "id": "43",
+       "title": "The strange case of Dr. Jekyll and Mr. Hyde",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/43/pg43.cover.small.jpg",
+       "author": "Robert Louis Stevenson"
+      },
+      {
+       "id": "145",
+       "title": "Middlemarch",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/145/pg145.cover.small.jpg",
+       "author": "George Eliot"
+      },
+      {
+       "id": "49297",
+       "title": "The Works of William Shakespeare [Cambridge Edition] [Vol. 5 of 9]",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/49297/pg49297.cover.small.jpg",
+       "author": "William Shakespeare"
+      },
+      {
+       "id": "67979",
+       "title": "The Blue Castle: a novel",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/67979/pg67979.cover.small.jpg",
+       "author": "L. M. (Lucy Maud) Montgomery"
+      },
+      {
+       "id": "2554",
+       "title": "Crime and Punishment",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/2554/pg2554.cover.small.jpg",
+       "author": "Fyodor Dostoyevsky"
+      },
+      {
+       "id": "1260",
+       "title": "Jane Eyre: An Autobiography",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/1260/pg1260.cover.small.jpg",
+       "author": "Charlotte Brontë"
+      },
+      {
+       "id": "5200",
+       "title": "Metamorphosis",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/5200/pg5200.cover.small.jpg",
+       "author": "Franz Kafka"
+      },
+      {
+       "id": "2680",
+       "title": "Meditations",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/2680/pg2680.cover.small.jpg",
+       "author": "Emperor of Rome Marcus Aurelius"
+      },
+      {
+       "id": "1184",
+       "title": "The Count of Monte Cristo",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/1184/pg1184.cover.small.jpg",
+       "author": "Alexandre Dumas, Auguste Maquet"
+      },
+      {
+       "id": "2641",
+       "title": "A Room with a View",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/2641/pg2641.cover.small.jpg",
+       "author": "E. M. (Edward Morgan) Forster"
+      },
+      {
+       "id": "174",
+       "title": "The Picture of Dorian Gray",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/174/pg174.cover.small.jpg",
+       "author": "Oscar Wilde"
+      },
+      {
+       "id": "37106",
+       "title": "Little Women; Or, Meg, Jo, Beth, and Amy",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/37106/pg37106.cover.small.jpg",
+       "author": "Louisa May Alcott"
+      },
+      {
+       "id": "98",
+       "title": "A Tale of Two Cities",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/98/pg98.cover.small.jpg",
+       "author": "Charles Dickens"
+      },
+      {
+       "id": "64317",
+       "title": "The Great Gatsby",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/64317/pg64317.cover.small.jpg",
+       "author": "F. Scott (Francis Scott) Fitzgerald"
+      },
+      {
+       "id": "65238",
+       "title": "The Secret of Chimneys",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/65238/pg65238.cover.small.jpg",
+       "author": "Agatha Christie"
+      },
+      {
+       "id": "2600",
+       "title": "War and Peace",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/2600/pg2600.cover.small.jpg",
+       "author": "Leo Tolstoy"
+      },
+      {
+       "id": "1952",
+       "title": "The Yellow Wallpaper",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/1952/pg1952.cover.small.jpg",
+       "author": "Charlotte Perkins Gilman"
+      },
+      {
+       "id": "1259",
+       "title": "Twenty years after",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/1259/pg1259.cover.small.jpg",
+       "author": "Alexandre Dumas, Auguste Maquet"
+      },
+      {
+       "id": "1727",
+       "title": "The Odyssey Rendered into English prose for the use of those who cannot read the original",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/1727/pg1727.cover.small.jpg",
+       "author": "Homer"
+      },
+      {
+       "id": "1232",
+       "title": "The Prince",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/1232/pg1232.cover.small.jpg",
+       "author": "Niccolò Machiavelli"
+      },
+      {
+       "id": "394",
+       "title": "Cranford",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/394/pg394.cover.small.jpg",
+       "author": "Elizabeth Cleghorn Gaskell"
+      }
+     ],
+     "hasNext": true
+    }
+   }
+  },
+  {
+   "fn": "popular",
+   "args": [
+    17,
+    {
+     "lang": "en"
+    }
+   ],
+   "result": {
+    "ok": {
+     "items": [
+      {
+       "id": "1404",
+       "title": "The Federalist Papers",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/1404/pg1404.cover.small.jpg",
+       "author": "Alexander Hamilton, John Jay, James Madison"
+      },
+      {
+       "id": "308",
+       "title": "Three men in a boat (to say nothing of the dog)",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/308/pg308.cover.small.jpg",
+       "author": "Jerome K. (Jerome Klapka) Jerome"
+      },
+      {
+       "id": "786",
+       "title": "Hard Times",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/786/pg786.cover.small.jpg",
+       "author": "Charles Dickens"
+      },
+      {
+       "id": "12116",
+       "title": "Struwwelpeter: Merry Stories and Funny Pictures",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/12116/pg12116.cover.small.jpg",
+       "author": "Heinrich Hoffmann"
+      },
+      {
+       "id": "2781",
+       "title": "Just so stories",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/2781/pg2781.cover.small.jpg",
+       "author": "Rudyard Kipling"
+      },
+      {
+       "id": "4367",
+       "title": "Personal Memoirs of U. S. Grant, Complete",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/4367/pg4367.cover.small.jpg",
+       "author": "Ulysses S. (Ulysses Simpson) Grant"
+      },
+      {
+       "id": "55201",
+       "title": "The Republic of Plato",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/55201/pg55201.cover.small.jpg",
+       "author": "Plato"
+      },
+      {
+       "id": "5131",
+       "title": "Childe Harold's Pilgrimage",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/5131/pg5131.cover.small.jpg",
+       "author": "George Gordon Byron Byron"
+      },
+      {
+       "id": "31591",
+       "title": "Language of Flowers",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/31591/pg31591.cover.small.jpg",
+       "author": "Kate Greenaway"
+      },
+      {
+       "id": "71162",
+       "title": "The complete works of John Gower, volume 2",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/71162/pg71162.cover.small.jpg",
+       "author": "John Gower"
+      },
+      {
+       "id": "24518",
+       "title": "Memoirs of Extraordinary Popular Delusions and the Madness of Crowds",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/24518/pg24518.cover.small.jpg",
+       "author": "Charles Mackay"
+      },
+      {
+       "id": "74878",
+       "title": "The game of life and how to play it",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/74878/pg74878.cover.small.jpg",
+       "author": "Florence Scovel Shinn"
+      },
+      {
+       "id": "1164",
+       "title": "The iron heel",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/1164/pg1164.cover.small.jpg",
+       "author": "Jack London"
+      },
+      {
+       "id": "6435",
+       "title": "The Principles of Scientific Management",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/6435/pg6435.cover.small.jpg",
+       "author": "Frederick Winslow Taylor"
+      },
+      {
+       "id": "3268",
+       "title": "The Mysteries of Udolpho",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/3268/pg3268.cover.small.jpg",
+       "author": "Ann Ward Radcliffe"
+      },
+      {
+       "id": "45631",
+       "title": "Twelve Years a Slave Narrative of Solomon Northup, a Citizen of New-York, Kidnapped in Washington City in 1841, and Rescued in 1853, from a Cotton Plantation near the Red River in Louisiana",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/45631/pg45631.cover.small.jpg",
+       "author": "Solomon Northup"
+      },
+      {
+       "id": "53419",
+       "title": "Twenty-Five Ghost Stories",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/53419/pg53419.cover.small.jpg"
+      },
+      {
+       "id": "33870",
+       "title": "Chess Fundamentals",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/33870/pg33870.cover.small.jpg",
+       "author": "José Raúl Capablanca"
+      },
+      {
+       "id": "19322",
+       "title": "The Antichrist",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/19322/pg19322.cover.small.jpg",
+       "author": "Friedrich Wilhelm Nietzsche"
+      },
+      {
+       "id": "42389",
+       "title": "The Pirate Andrew Lang Edition",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/42389/pg42389.cover.small.jpg",
+       "author": "Walter Scott"
+      }
+     ],
+     "hasNext": false
+    }
+   }
+  },
+  {
+   "fn": "popular",
+   "args": [
+    1,
+    {
+     "lang": "ru"
+    }
+   ],
+   "result": {
+    "ok": {
+     "items": [
+      {
+       "id": "16527",
+       "title": "1001 задача для умственного счета",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/16527/pg16527.cover.small.jpg",
+       "author": "Sergei Aleksandrovich Rachinskii"
+      },
+      {
+       "id": "14741",
+       "title": "Духовные оды",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/14741/pg14741.cover.small.jpg",
+       "author": "Gavriil Romanovich Derzhavin"
+      },
+      {
+       "id": "5316",
+       "title": "Красавице, которая нюхала табак",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/5316/pg5316.cover.small.jpg",
+       "author": "Aleksandr Sergeevich Pushkin"
+      },
+      {
+       "id": "30774",
+       "title": "Московия в представлении иностранцев XVI-XVII в.",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/30774/pg30774.cover.small.jpg",
+       "author": "P. N. (Pavel Natanovich) Apostol"
+      },
+      {
+       "id": "37196",
+       "title": "Женское международное движение: Сборник статей",
+       "cover": "https://gutenberg.pglaf.org/cache/epub/37196/pg37196.cover.small.jpg",
+       "author": "Various"
+      }
+     ],
+     "hasNext": false
+    }
+   }
+  }
+ ],
+ "missing": []
+}
